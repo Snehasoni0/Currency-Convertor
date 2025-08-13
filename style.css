@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 75vh;
+    background-color: #144081;
+    position: relative;
+}
+
+.container h1 {
+    padding: 10px;
+    color: #fff;
+}
+
+.headline {
+    width: 70vw;
+    margin: 10px auto;
+    padding: 20px;
+    background-color: rgb(26, 26, 26);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.content {
+    color: white;
+}
+
+.content h2 {
+    font-size: 40px;
+}
+
+.content h2 span {
+    color: rgb(204 204 213);
+    font-size: 60px;
+    font-family: cursive;
+}
+
+.content p {
+    padding: 14px 0px;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.icon i {
+    color: white;
+    font-size: 170px;
+}
+
+.converter-div {
+    width: 310px;
+    height: 270px;
+    position: absolute;
+    left: calc(50% - 155px);
+    top: 68%;
+    background-color: #f6e1e1;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid #144081;
+}
+
+.converter-div h2 {
+    text-align: center;
+}
+
+.converter-div form {
+    margin-top: 10px;
+}
+
+.converter-div form input {
+    font-size: 14px;
+    width: 100%;
+    margin: 5px 0px;
+    padding: 5px 2px;
+    border: 1px solid black;
+
+}
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+
+.dropdown p{
+    font-size: 12px;
+}
+.select-choice {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 0px 4px;
+}
+
+img {
+    width: 40px;
+}
+
+select {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.fa-solid{
+    cursor: pointer;
+}
+
+.msg {
+    font-size: 14px;
+    padding: 10px 0px;
+    text-align: center;
+}
+
+button {
+    width: 85%;
+    font-size: 18px;
+    display: block;
+    margin: 10px auto;
+    padding: 10px 0px;
+    background-color: #144081;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}

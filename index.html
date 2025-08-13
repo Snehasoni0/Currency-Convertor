@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Convertor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <h1><i class="fa-solid fa-coins"></i> Coinverter</h1>
+        <div class="headline">
+            <div class="content">
+                <h2>
+                    <span>C</span>onvert
+                    <span>C</span>urrency
+                    <span>I</span>nstantly
+                </h2>
+                <p>Get real-time exchange rates for 100+ currencies</p>
+            </div>
+            <div class="icon">
+                <i class="fa-solid fa-globe"></i>
+            </div>
+        </div>
+        <div class="converter-div">
+            <h2>Convertor</h2>
+            <form action="">
+                <p>Enter Amount:</p>
+                <input type="number" placeholder="Enter Amount Here" class="amt">
+                <div class="dropdown">
+                    <div class="from">
+                        <p>From</p>
+                        <div class="select-choice">
+                            <img src="">
+                            <select name="from"></select>
+                        </div>
+                    </div>
+                    <i class="switchBtn fa-solid fa-arrow-right-arrow-left"></i>
+                    <div class="to">
+                        <p>To</p>
+                        <div class="select-choice">
+                            <img src="">
+                            <select name="to"></select>
+                        </div>
+                    </div>
+                </div>
+                <div class="msg">Select currencies and enter amount</div>
+                <button id="ExgBtn">Get Exchange Rate</button>
+            </form>
+        </div>
+    </div>
+    <script type="module" src="index.js"></script>
+    <script src="list.js"></script>
+</body>
+
+</html>
